@@ -68,7 +68,7 @@ export default function Home() {
         className="flex gap-6 mt-10"
       >
         <a
-          href="https://www.linkedin.com/"
+          href="https://www.linkedin.com/in/rohit-kumar-1108/"
           target="_blank"
           className="text-xl hover:text-purple-400 transition"
         >
@@ -76,7 +76,7 @@ export default function Home() {
         </a>
 
         <a
-          href="https://github.com/"
+          href="https://github.com/Rohit-Kumar1108"
           target="_blank"
           className="text-xl hover:text-purple-400 transition"
         >
@@ -84,7 +84,7 @@ export default function Home() {
         </a>
 
         <a
-          href="mailto:yourmail@gmail.com"
+          href="mailto:rohitkumar1108@gmail.com"
           className="text-xl hover:text-purple-400 transition"
         >
           <MdEmail />
